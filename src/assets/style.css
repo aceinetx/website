@@ -1,0 +1,32 @@
+body {
+  background-color: #101010;
+  color: white;
+
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: orange;
+  text-decoration: none;
+  transition: cubic-bezier(0.445, 0.05, 0.55, 0.95) 0.5s;
+}
+
+a:visited {
+  color: orange;
+}
+
+a:hover {
+  background-color: orange;
+  color: black;
+  text-decoration: overline;
+}
+
+.noselect {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
