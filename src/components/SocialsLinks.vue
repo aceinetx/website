@@ -3,7 +3,7 @@
 <template>
   <div class="links">
     <a href="https://github.com/aceinetx">github</a>&VeryThinSpace;
-    <a href="https://t.me/rvnfml">telegram</a>&VeryThinSpace;
+    <a href="https://t.me/lmkgg">telegram</a>&VeryThinSpace;
     <a href="https://discord.com/users/aceinet">discord</a>
   </div>
 </template>
