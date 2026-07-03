@@ -2,7 +2,7 @@
 
 <template>
   <footer>
-    <p>aceinetx 2022-2025</p>
+    <p>aceinetx 2022-2026</p>
     &nbsp;
     <p>aceinetx@proton.me</p>
   </footer>
