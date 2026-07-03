@@ -21,10 +21,11 @@ const lines = [
   'cmake .. -GNinja -DCMAKE_BUILD_TYPE=Debug',
   'go build',
   'cargo build',
-  'as -o main.o main.s',
   'g++ -ffreestanding -m32 -o main -fno-exceptions -fno-rtti main.cc',
   'fasm main.s',
   'llc -filetype=obj -o source.o a.bc',
+  'sudo nixos-rebuild switch --flake /etc/nixos/ --show-trace',
+  'nvim hello.c',
 ]
 
 function shuffle(array: string[]) {
