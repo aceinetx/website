@@ -1,7 +1,24 @@
 <script setup lang="ts"></script>
 
 <template>
-  <tdiv id="background" class="noselect"></tdiv>
+  <tdiv id="background" class="noselect">
+    Yeah look into my heart (into my heart). All these memories of us fall apart (we fall apart).
+    Left me broken yeah you left me with some scars (with some scars). Why'd you have to tear me
+    right apart (right apart). I just really wanna hold you close. By the moonlight we can overdose
+    on our love. It's descended written in the fucking stars right above. You just want me for one
+    night don't take advantage of my love. Baby don't take advantage. All these motherfuckin' scars
+    left me damaged. In the night got me feeling so abandoned. Is this a love story or is this a
+    tragedy?. Yeah look into my heart (into my heart). All these memories of us fall apart (we fall
+    apart). Left me broken yeah you left me with some scars (with some scars). Why'd you have to tear
+    me right apart (right apart). I just really wanna hold you close. By the moonlight we can
+    overdose on our love. It's descended written in the fucking stars right above. You just want me
+    for one night don't take advantage of my love. Now I just wanna run away. We can meet up at my
+    hideaway. Yeah if the mood is right for today. We can come into my castle we can play. You just
+    want me for one night don't take advantage of my love (love -ove -ove). Take advantage of my
+    love. It's descended written in the fucking stars right above (right above right above). Yeah
+    look into my heart (into my heart). All these memories of us fall apart (we fall apart). Left me
+    broken yeah you left me with those scars (with some scars). Why'd you have to tear me right apart (right apart)
+  </tdiv>
 </template>
 
 <style scoped>
@@ -15,53 +32,4 @@
 export default {
   name: 'ShellBackground',
 }
-
-const lines = [
-  'gcc -Wall -Wextra -o main -std=c90 main.c',
-  'cmake .. -GNinja -DCMAKE_BUILD_TYPE=Debug',
-  'go build',
-  'cargo build',
-  'g++ -ffreestanding -m32 -o main -fno-exceptions -fno-rtti main.cc',
-  'fasm main.s',
-  'llc -filetype=obj -o source.o a.bc',
-  'sudo nixos-rebuild switch --flake /etc/nixos/ --show-trace',
-  'nvim hello.c',
-]
-
-function shuffle(array: string[]) {
-  for (let i = array.length - 1; i > 0; i--) {
-    const j: number = Math.floor(Math.random() * (i + 1))
-    const line_i = array[i]!
-    const line_j = array[j]!
-    array[j] = line_i
-    array[i] = line_j
-  }
-}
-
-function appendLines() {
-  const uniqueLines = [...lines]
-  shuffle(uniqueLines)
-  if (Math.random() < 0.1) {
-    uniqueLines.unshift('# this message is kinda rare')
-  }
-  uniqueLines.push('# hello, I am aceinetx!')
-
-  const background = document.querySelector('#background')
-  if (background == null) return
-
-  uniqueLines.forEach((line, index) => {
-    setTimeout(
-      () => {
-        const p = document.createElement('p')
-        p.textContent = `linux :: ~ > ${line}`
-        background.appendChild(p)
-      },
-      (500 + Math.floor(Math.random() % 2000)) * index,
-    )
-  })
-}
-
-document.addEventListener('DOMContentLoaded', function () {
-  appendLines()
-})
 </script>
