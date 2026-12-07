@@ -25,6 +25,7 @@
 #background {
   filter: blur(0.08rem);
   z-index: -999;
+  color: #505050;
 }
 </style>
 

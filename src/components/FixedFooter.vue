@@ -16,7 +16,7 @@ footer {
   width: 100%;
   text-align: center;
   z-index: 1000;
-  color: #505050;
+  color: #707070;
 }
 
 footer * {
